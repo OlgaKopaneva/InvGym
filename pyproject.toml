@@ -1,0 +1,49 @@
+[project]
+name = "rl-for-im"
+version = "1.0.0"
+description = "InvGym: A Extensible Reinforcement Learning Environment for Inventory Management."
+license = "MIT"
+license-files = ["LICENSE"]
+
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "matplotlib>=3.10",
+    "pandas>=2.3",
+    "pyarrow",
+    "scipy>=1.16",
+    "seaborn>=0.13",
+    "statsmodels>=0.14",
+    "tensorboard>=2.20",
+    "wandb>=0.21",
+    "gymnasium>=1.2.3",
+    "torch>=2.10.0",
+    "tqdm>=4.67.3",
+    "scikit-learn>=1.8.0",
+    "comet-ml>=3.57.3",
+    "numba>=0.65.1",
+]
+
+[dependency-groups]
+demo = [
+    "plotly>=6.6.0",
+    "streamlit>=1.58.0",
+    "watchdog>=6.0.0",
+]
+dev = [
+    "ipykernel>=6.30",
+    "openpyxl>=3.1.5",
+    "tyro>=0.9.31",
+    "jupyterlab",
+]
+
+[project.urls]
+Repository = "https://github.com/OlgaKopaneva/InvGym"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rl_for_im*"]
